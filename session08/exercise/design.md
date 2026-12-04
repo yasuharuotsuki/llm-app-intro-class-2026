@@ -20,7 +20,7 @@
 
 記入例：`sample-app/keyword-app`。活動名や持ち物は、資料と同じ語で聞かれるため。
 
-狙うレベル:レベル１、'your-app/chat-app'。勉強法を見つけられないから。
+狙うレベル:レベル１、'your-app/chat-app'。未定
 
 ## 4. 検索方式（キーワード・ベクトル・Function Calling）と理由
 
