@@ -26,14 +26,14 @@ BASE_DIR = Path(__file__).resolve().parent
 MODEL = os.getenv('OPENAI_MODEL', 'gpt-6-luna')
 
 # LLMへの指示。
-INSTRUCTIONS = 'あなたは授業の学習を手伝うアシスタントです。日本語で簡潔に答えてください。'
+INSTRUCTIONS = 'あなたの学習を手伝います。わからないところなど気軽に聞いてください。'
 
 # 1つの会話で質問できる回数の上限。履歴が長いほど、送るトークン数と料金が増える。
-MAX_TURNS = 10
+MAX_TURNS = 20
 
 # ===== ここからアプリ =====
 
-app = FastAPI(title='チャットアプリ')
+app = FastAPI(title='試験対策アプリ')
 
 
 class Message(BaseModel):
