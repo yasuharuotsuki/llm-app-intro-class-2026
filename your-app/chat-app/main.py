@@ -29,7 +29,7 @@ MODEL = os.getenv('OPENAI_MODEL', 'gpt-6-luna')
 INSTRUCTIONS = 'あなたの学習を手伝います。わからないところなど気軽に聞いてください。'
 
 # 1つの会話で質問できる回数の上限。履歴が長いほど、送るトークン数と料金が増える。
-MAX_TURNS = 20
+MAX_TURNS = 10
 
 # ===== ここからアプリ =====
 
